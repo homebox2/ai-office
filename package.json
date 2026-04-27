@@ -1,0 +1,20 @@
+{
+  "name": "ai-office",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Terminal AI office animation",
+  "scripts": {
+    "start": "tsx src/index.jsx"
+  },
+  "dependencies": {
+    "ink": "^5.0.1",
+    "react": "^18.3.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
